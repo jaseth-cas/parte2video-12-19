@@ -1,0 +1,14 @@
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\bin\Debug\net8.0\video12-19.exe
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\bin\Debug\net8.0\video12-19.deps.json
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\bin\Debug\net8.0\video12-19.runtimeconfig.json
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\bin\Debug\net8.0\video12-19.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\bin\Debug\net8.0\video12-19.pdb
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\video12-19.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\video12-19.AssemblyInfoInputs.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\video12-19.AssemblyInfo.cs
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\video12-19.csproj.CoreCompileInputs.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\video12-19.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\refint\video12-19.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\video12-19.pdb
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\video12-19.genruntimeconfig.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\practica 2\video12-19\video12-19\obj\Debug\net8.0\ref\video12-19.dll
